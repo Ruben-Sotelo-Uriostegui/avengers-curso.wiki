@@ -3,4 +3,4 @@
 Hola bienvenido al la wiki de prueba 
 
 para información de instalación 
-clic aqui
+clic [aqui](Intalaciones)
